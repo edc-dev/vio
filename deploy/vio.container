@@ -17,8 +17,7 @@ Image=ghcr.io/edc-dev/vio:latest
 AutoUpdate=registry
 Pull=missing
 ContainerName=vio
-# still the old Keycloak on atlas-old until the piezo realm moves to keycloak.imagis.io
-Environment=AUTH_URL=https://auth.imagis.io/realms/piezo/protocol/openid-connect/token
+Environment=AUTH_URL=https://keycloak.imagis.io/realms/piezo/protocol/openid-connect/token
 Environment=AUTH_CLIENT_ID=piezo-client
 Environment=DATA_URL=https://gis.edc.hr/postgrest
 Secret=vio-cesium-token,type=env,target=CESIUM_TOKEN
